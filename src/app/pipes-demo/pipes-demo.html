@@ -1,0 +1,45 @@
+<p>pipes-demo works!</p>
+
+<div>
+This is a short date :- {{presentDate | date:'shortDate' }} <br/>
+This line shows the full date :- {{presentDate | date:'fullDate'}} <br/>
+This will show a formatted date:- {{presentDate | date:'M/dd/yyyy'}} <br/>
+This indicates the hours and minutes:- {{presentDate | date:'h/mm'}} <br/>
+Adrian San Pedro
+</div>
+
+<div>
+Date with uppercase :- {{presentDate | date:'fullDate' | uppercase}} <br/>
+Date with lowercase :- {{presentDate | date:'medium' | lowercase}} <br/>
+</div>
+
+<h3> Currency Pipe </h3>
+<p>{{price | currency: '':true}}</p>
+<p>{{price | currency: 'INR'}}</p>
+
+<div>
+<h3>Start index:- {{Fruits | slice:2}}</h3>
+<h4>Start and end index:- {{Fruits | slice:1:4}}</h4>
+<h5>Negative index:- {{Fruits | slice:-2}}</h5>
+<h6>Negative start and end index:- {{Fruits | slice:-4:-2}}</h6>
+</div>
+
+<h3>Decimal Pipe</h3>
+<div style="text-align:left">
+<p>{{decimalNum1 | number:'1.1'}}</p>
+<p>{{decimalNum2 | number:'1.1-4'}}</p>
+<p>{{decimalNum3 | number:'1.1'}}</p>
+</div>
+
+<h3>Percent Pipe</h3>
+<div style="text-align:left">
+<p>{{decimalNum4 | percent}}</p>
+<p>{{decimalNum5 | percent}}</p>
+</div>
+
+<h3>TitleCase Pipe</h3>
+<div style="text-align:left">
+Base form: {{demo_sents}}<br/>
+TitleCase form: {{demo_sents | titlecase }}<br/>
+
+</div>
